@@ -1,0 +1,9 @@
+python-telegram-bot==20.5
+pypdf
+pdf2image
+pytesseract
+Pillow
+fpdf
+langdetect
+requests
+googletrans==4.0.0-rc1
